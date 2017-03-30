@@ -12,7 +12,7 @@ If you are new to utility-based AI or just need a refresher, we recommend readin
   * Creating Input Definitions
   * Setting Up Archetypes
   * Sculpting Behaviors
-  * Using Considerations
+  * Using [Considerations](https://github.com/apoch/curvature/wiki/Considerations)
   * Selecting Behavior Sets
 
 ## Project Road-map
