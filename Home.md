@@ -8,7 +8,7 @@ The main interface for Curvature is centered around a _project_. Projects contai
 If you are new to utility-based AI or just need a refresher, we recommend reading through the following documentation in order. If you want to brush up on specific topics, feel free to skip around as you see fit.
 
   * [Utility Theory Crash Course](https://github.com/apoch/curvature/wiki/Utility-Theory-Crash-Course)
-  * Defining Actor Properties with the Knowledge Base
+  * Defining Actor Properties with the [Knowledge Base](https://github.com/apoch/curvature/wiki/Knowledge-Base)
   * Creating Input Definitions
   * Setting Up Archetypes
   * Sculpting Behaviors
