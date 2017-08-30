@@ -16,7 +16,7 @@ If you are new to utility-based AI or just need a refresher, we recommend readin
   * Selecting Behavior Sets
 
 ## Project Road-map
-There are a number of areas of Curvature under active development. The project README file contains some high-level points that I'd like to hit in the near future. The [Issues tracker](https://github.com/apoch/curvature/issues) is also a great place to see what I'm working on.
+There are a number of areas of Curvature under active development. The [project README file](https://github.com/apoch/curvature/blob/master/README.md) contains some high-level points that I'd like to hit in the near future. The [Issues tracker](https://github.com/apoch/curvature/issues) is also a great place to see what I'm working on.
 
 ## Feedback and Support
 Please feel free to file a [GitHub Issue](https://github.com/apoch/curvature/issues) against Curvature if you have any feedback, questions, or need support. This is a labor of love and a spare-time project, so please understand that responses may take a few days.
