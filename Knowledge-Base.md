@@ -2,6 +2,8 @@
 
 Virtually all Artificial Intelligence applications involve a *knowledge representation* which stores data for use by AI agents in their decision-making processes. Curvature provides a comprehensive *knowledge base* feature which serves to house such data. More specifically, all decisions in Curvature's AI model are derived from information stored in the knowledge base.
 
+![An example knowledge base with some entries](https://raw.githubusercontent.com/apoch/curvature/master/Images/Screenshots/Tabs-Knowledge-Base.png)
+
 ### Knowledge Types
 
 Curvature can store arbitrary data associated with each agent in a simulation, or *scenario*. Some types of knowledge can also be derived from other information, typically via a formula or equation. A classic example of derived knowledge is *distance* - the positions of two agents in a simulation are "built in" to the world, and the distance between those two agents can be computed using a simple equation.
