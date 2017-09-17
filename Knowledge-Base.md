@@ -15,3 +15,5 @@ There are some built-in equations that can be used to derive properties as well,
 ### Knowledge Parameterization
 
 Knowledge records in Curvature can be *parameterized*. For instance, a health value can be limited to the range `[0, 100]`. A distance might have a *configurable range*, meaning that individual *considerations* can specify the minimum and maximum distance over which the consideration operates.
+
+Knowledge is independent of actual parameterization settings, however. In other words, *knowledge* is just a numerical fact about the world. In order to "care" about that knowledge, our AI must use an *input axis* - a mapping from *knowledge* to *importance*.
